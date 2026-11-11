@@ -8,7 +8,7 @@ run:
 	uv run python -m src
 
 clean:
-	find . -type -name "__pycache__" -exec rm -rf {} +
+	find . -type d -name "__pycache__" -exec rm -rf {} +
 	rm -rf .mypy_cache
 	rm -rf .pytest_cache
 
