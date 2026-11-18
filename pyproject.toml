@@ -8,4 +8,6 @@ dependencies = [
     "fire>=0.7.1",
     "pathlib>=1.0.1",
     "pydantic>=2.14.3",
+    "tensor>=0.3.6",
+    "transformers>=5.20.2",
 ]
