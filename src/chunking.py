@@ -1,6 +1,7 @@
 from tqdm import tqdm
 from pathlib import Path
 from typing import Any, List, Dict
+from src.data_models import MinimalSearchResults
 
 class Chunk():
     def __init__(self, 
@@ -30,5 +31,11 @@ class Chunk():
         return all_chunks
 
 
+    def py_chunk(self, file_path:str, text:str, chunk_size: int) -> List[Dict]
+        start = 0
+        pos = 0
 
-    def py_chunk(self, file_path:str, text:str, chunk_size: int) -> 
+        
+
+    def md_chunk(self, file_path:str, text:str, chunk_size:int) -> List[Dict]
+        pass
