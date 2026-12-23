@@ -21,21 +21,22 @@ class Chunk():
         #chunking through all the python files 
         for f in tqdm(py_files):
             text = Path(f).read_text(encoding="utf-8")
-            all_chunks.extend(py_chunk(f, text, size))
+            all_chunks.extend(self.py_chunk(f, text, size))
 
         #chunking through all the markdown files
         for f in tqdm(md_files):
             text= Path(f).read_text(encoding="utf-8")
-            all_chunks.extend(md_chunk(f, text, size))
+            all_chunks.extend(self.md_chunk(f, text, size))
 
         return all_chunks
-
+    def slice_range(self, )
 
     def py_chunk(self, file_path:str, text:str, chunk_size: int) -> List[Dict]
-        start = 0
-        pos = 0
 
         
 
     def md_chunk(self, file_path:str, text:str, chunk_size:int) -> List[Dict]
-        pass
+        
+        lines = text.splitlines(keepends=True)
+        for line in lines:
+            if line.startswith("#", "##", "###")
